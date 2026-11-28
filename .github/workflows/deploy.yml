@@ -3,6 +3,15 @@ name: Build, test and deploy
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'AGENTS.md'
+      - 'Agents.md'
+      - 'agents.md'
+      - '**/AGENTS.md'
+      - '**/Agents.md'
+      - '**/agents.md'
+      - '.codex/**'
+      - '.agents/**'
   pull_request:
     branches: [main]
   workflow_dispatch:
